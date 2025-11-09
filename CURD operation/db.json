@@ -1,0 +1,36 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "title": "Intro to Backend",
+      "instructor": "Alice",
+      "duration": "10"
+    },
+    {
+      "id": 2,
+      "title": "Intro to express",
+      "instructor": "Bob",
+      "duration": "20"
+    },
+    {
+      "id": 3,
+      "title": "Intro to Fronted",
+      "instructor": "Bob",
+      "duration": "20"
+    },
+    {
+      "id": 3,
+      "title": "Intro to mongoose",
+      "instructor": "gob",
+      "duration": "30"
+    },
+    {
+      "id": 4,
+      "title": "Intro to nodemon",
+      "instructor": "gov",
+      "duration": "34"
+    },
+    { "title": "Redux", "instructor": "hob", "duration": "34", "id": 5 },
+    { "title": "Redux", "instructor": "hob", "duration": "34", "id": 6 }
+  ]
+}
